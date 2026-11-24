@@ -3,7 +3,7 @@ from telegram import Update
 from telegram.ext import Application, CommandHandler, MessageHandler, filters, ContextTypes
 import yt_dlp
 
-BOT_TOKEN = "9049798538:AAEMU5H88MVThO8N4nb2e_Nut9ryEJTKRpA"
+BOT_TOKEN = os.getenv("BOT_TOKEN")
 
 async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
     await update.message.reply_text("👋 أهلاً بك في مريا داونلودر!\nأرسلي رابط الفيديو وسأحمله لك ✅")
